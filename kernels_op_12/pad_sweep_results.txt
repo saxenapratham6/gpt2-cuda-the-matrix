@@ -1,0 +1,352 @@
+===== PAD=0  (smem per block = 8192 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       200.42
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  6635520
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        25.88
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        16.96
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        76.62
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       128.35
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  2211840
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       289.79
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  8847360
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        31.79
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       499.26
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  8847360
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+===== PAD=1  (smem per block = 8320 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       164.90
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   442368
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        26.18
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        17.18
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        77.96
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       119.30
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   147456
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       236.29
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   589824
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        32.96
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       469.22
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   589824
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+===== PAD=2  (smem per block = 8448 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       165.57
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        26.20
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        17.06
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        77.71
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       119.14
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       236.96
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        32.84
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       469.18
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+===== PAD=3  (smem per block = 8576 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       165.25
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   442368
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        26.17
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        16.99
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        77.94
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       119.33
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   147456
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       236.48
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   589824
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        32.92
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       469.66
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   589824
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+===== PAD=4  (smem per block = 8704 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       166.14
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   442368
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        26.17
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        16.77
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        77.38
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       119.01
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   147456
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       236.54
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   589824
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        32.88
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       470.11
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   589824
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+===== PAD=8  (smem per block = 9216 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       167.58
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  1327104
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        26.08
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        17.02
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        76.65
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       119.68
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                   442368
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       239.33
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  1769472
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        32.83
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       470.34
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  1769472
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+===== PAD=16  (smem per block = 10240 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       178.72
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  3096576
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        25.84
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        17.41
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        76.04
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       120.77
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  1032192
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us          252
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  4128768
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        32.58
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       475.20
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  4128768
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+===== PAD=32  (smem per block = 12288 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       200.67
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  6635520
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        25.88
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        17.31
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        76.09
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       129.31
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  2211840
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       290.14
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  8847360
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        31.76
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       499.81
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  8847360
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+===== PAD=64  (smem per block = 16384 bytes) =====
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+==PROF== Profiling "matmul_forward_kernel": 0%....50%....100% - 3 passes
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (36, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       200.42
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  6635520
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        25.89
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      7077888
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       442368
+    gpu__time_duration.sum                                            us        17.09
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                        0
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        76.56
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst            0
+    smsp__sass_inst_executed_op_shared_st.sum                       inst            0
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       129.09
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  2211840
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.66
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      2359296
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       147456
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (48, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       290.18
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  8847360
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        31.81
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+  matmul_forward_kernel(float *, const float *, const float *, const float *, int, int, int) (12, 4, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    gpu__time_duration.sum                                            us       500.22
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum                        0
+    l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum                  8847360
+    sm__warps_active.avg.pct_of_peak_sustained_active                  %        16.67
+    smsp__sass_inst_executed_op_shared_ld.sum                       inst      9437184
+    smsp__sass_inst_executed_op_shared_st.sum                       inst       589824
+restored kernels/matmul.cuh

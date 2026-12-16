@@ -1,0 +1,771 @@
+job 24816502 is starting on gpub043.delta.ncsa.illinois.edu
+
+
+--------------------encoder_forward test passed!--------------------
+--------------------layernorm_forward test passed!--------------------
+--------------------attention_forward test passed!--------------------
+--------------------residual_forward test passed!--------------------
+--------------------gelu_forward test passed!--------------------
+--------------------matmul_forward test passed!--------------------
+********************* All Random Tests Finished! *********************
+Starting test_gpt2_kernels
+test-gpt2-kernels - TF32 Mode is turned OFF.
+test-gpt2-kernels - Allocated 221 MiB for activations
+--------------------- encoder Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 0 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 1 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000006, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 2 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 3 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000017, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 4 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000015, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 5 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 6 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000002, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 7 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 8 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 9 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 10 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 11 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+_______________________________ All kernel tests done! _______________________________
+========= COMPUTE-SANITIZER
+Starting test_gpt2_kernels
+test-gpt2-kernels - TF32 Mode is turned OFF.
+test-gpt2-kernels - Allocated 221 MiB for activations
+--------------------- encoder Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 0 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 1 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000006, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 2 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 3 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000017, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 4 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000015, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 5 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 6 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000002, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 7 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 8 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 9 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 10 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 11 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+_______________________________ All kernel tests done! _______________________________
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+Starting test_gpt2_kernels
+test-gpt2-kernels - TF32 Mode is turned OFF.
+test-gpt2-kernels - Allocated 221 MiB for activations
+--------------------- encoder Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 0 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 1 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000006, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 2 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 3 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000017, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 4 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000015, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 5 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 6 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000002, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 7 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 8 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 9 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 10 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 11 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+_______________________________ All kernel tests done! _______________________________
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+Starting test_gpt2_kernels
+test-gpt2-kernels - TF32 Mode is turned OFF.
+test-gpt2-kernels - Allocated 221 MiB for activations
+--------------------- encoder Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 0 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 1 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000006, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 2 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 3 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000017, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 4 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000015, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 5 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 6 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000002, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 7 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 8 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 9 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 10 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 11 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+_______________________________ All kernel tests done! _______________________________
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+Starting test_gpt2_kernels
+test-gpt2-kernels - TF32 Mode is turned OFF.
+test-gpt2-kernels - Allocated 221 MiB for activations
+--------------------- encoder Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 0 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 1 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000006, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 2 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 3 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000017, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 4 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000015, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 5 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 6 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000002, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000011, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 7 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 8 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000012, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 9 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000016, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 10 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000005, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000010, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+
+______________________________ Layer 11 ______________________________
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000003, RMSE 0.000000) ---------------------
+--------------------- attention Kernel Passed (max err 0.000001, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000014, RMSE 0.000000) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000004, RMSE 0.000000) ---------------------
+--------------------- gelu Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- matmul Kernel Passed (max err 0.000009, RMSE 0.000001) ---------------------
+--------------------- residual Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+--------------------- layernorm Kernel Passed (max err 0.000000, RMSE 0.000000) ---------------------
+_______________________________ All kernel tests done! _______________________________
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+job 24816502 is completed on gpub043.delta.ncsa.illinois.edu
+
+

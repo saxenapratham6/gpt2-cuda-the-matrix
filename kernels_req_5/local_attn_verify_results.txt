@@ -1,0 +1,46 @@
+job 24816296 is starting on gpub043.delta.ncsa.illinois.edu
+
+
+============= Local Attention Skeleton Test Code (Inputs and Golden Solution Provided) =============
+
+ Testing Example 0: 
+-------------------- Test Passed! (Max Relative Error: 0.000631) --------------------
+GPU (B=2 T=35 NH=2 HS=64): 0.347 ms
+-------------------- Test Passed! (Max Relative Error: 0.000226) --------------------
+
+ Testing Example 1: 
+-------------------- Test Passed! (Max Relative Error: 0.003350) --------------------
+GPU (B=2 T=128 NH=2 HS=64): 0.058 ms
+-------------------- Test Passed! (Max Relative Error: 0.001810) --------------------
+
+ Testing Example 2: 
+-------------------- Test Passed! (Max Relative Error: 0.010893) --------------------
+GPU (B=2 T=253 NH=2 HS=64): 0.091 ms
+-------------------- Test Passed! (Max Relative Error: 0.005219) --------------------
+
+ Testing Example 3: 
+-------------------- Test Passed! (Max Relative Error: 0.008205) --------------------
+GPU (B=2 T=369 NH=2 HS=64): 0.127 ms
+-------------------- Test Passed! (Max Relative Error: 0.012999) --------------------
+
+ Testing Example 4: 
+-------------------- Test Passed! (Max Relative Error: 0.000515) --------------------
+GPU (B=2 T=35 NH=4 HS=64): 0.020 ms
+-------------------- Test Passed! (Max Relative Error: 0.000909) --------------------
+
+ Testing Example 5: 
+-------------------- Test Passed! (Max Relative Error: 0.002049) --------------------
+GPU (B=2 T=128 NH=4 HS=64): 0.074 ms
+-------------------- Test Passed! (Max Relative Error: 0.003442) --------------------
+
+ Testing Example 6: 
+-------------------- Test Passed! (Max Relative Error: 0.005074) --------------------
+GPU (B=2 T=253 NH=4 HS=64): 0.149 ms
+-------------------- Test Passed! (Max Relative Error: 0.005362) --------------------
+
+ Testing Example 7: 
+-------------------- Test Passed! (Max Relative Error: 0.008740) --------------------
+GPU (B=2 T=369 NH=4 HS=64): 0.222 ms
+-------------------- Test Passed! (Max Relative Error: 0.008924) --------------------
+
+================== End of Tests Reached ==================
