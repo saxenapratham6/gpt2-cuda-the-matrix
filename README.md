@@ -74,5 +74,3 @@ Other jobs: `generation_bench.slurm` (throughput benchmark), `verify_kv_cache.sl
 ## Acknowledgments
 
 The project framework, CPU reference kernels, test harness and benchmarks were provided by the ECE 408 course staff and keep their original copyright notices. The project is based on Andrej Karpathy's [llm.c](https://github.com/karpathy/llm.c) (MIT License, see `LICENSE`). Our use of AI tools is disclosed in section 7 of the final report.
-
-Course policy does not allow sharing ECE 408 project code outside the team, so this repository is kept private.
